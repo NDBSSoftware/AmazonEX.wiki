@@ -49,7 +49,7 @@ like snippet code bellow:
 ![1](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/1.png)   
 
 2.	Scroll down the page and find and check the following applications:   
-![2](https://github.com/FHConsultingBR/amazon/blob/master/img2/2.png)
+![2](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/2.png)
 
 3.	Click in **update** button to start the Update System.
 
@@ -80,15 +80,15 @@ After that it is necessary to copy and paste the snippet code below in **impEx I
 # 5) Setting AmazonConfig property
 
 In Hybris Management Console (hMC) ‣ Amazon Control Panel ‣ right click in Amazon Config ‣  Create [Amazon Config]   
-![3](https://github.com/FHConsultingBR/amazon/blob/master/img2/3.png)
+![3](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/3.png)
 
 ## 5.1) Basic Settings 
 You must check **Basic Settings** tag first, fill out those fields with your Amazon Payments seller credentials. You can find them in the Amazon Seller Central account.   
-![4](https://github.com/FHConsultingBR/amazon/blob/master/img2/4.png)
+![4](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/4.png)
 
 ## 5.2) General Settings 
 In **General Settings tag**, it is possible to enable or disable **Amazon Payments** with a unique click, and define easily basic setting of the extension.   
-![5](https://github.com/FHConsultingBR/amazon/blob/master/img2/5.png)
+![5](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/5.png)
 
 **Operation Mode:** It is possible to switch between following option of **Amazon Payment's** operation mode:   
 •	LoginAndPay:   
@@ -101,7 +101,7 @@ In **General Settings tag**, it is possible to enable or disable **Amazon Paymen
 
 ## 5.3) Login Settings
 Login Settings tag configure the **Amazon Payment's** Login service.   
-![6](https://github.com/FHConsultingBR/amazon/blob/master/img2/6.png)
+![6](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/6.png)
 
 **Request Complete Delivery Address:**  Enable or disable option to request the complete delivery address from shipping.
 
@@ -115,7 +115,7 @@ Login Settings tag configure the **Amazon Payment's** Login service.
 
 ## 5.4) Advanced Settings
 Advanced Setting tag to configure specific properties on Amazon Payment service   
-![7](https://github.com/FHConsultingBR/amazon/blob/master/img2/7.png)
+![7](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/7.png)
 
 **Normal Checkout:** Disable or enable normal checkout in shipment.
 
@@ -139,13 +139,13 @@ Advanced Setting tag to configure specific properties on Amazon Payment service
 
 ## 5.5) Log Settings
 Active **Amazon Payment's** log service.   
-![8](https://github.com/FHConsultingBR/amazon/blob/master/img2/8.png)
+![8](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/8.png)
 
 **Active log:**  Enable or disable log service with only one click.
 
 ## 5.6) Apearance Settings
 In **Apearance Settings** tag it is possible to customize the Amazon's components available.   
-![9](https://github.com/FHConsultingBR/amazon/blob/master/img2/9.png)
+![9](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/9.png)
 
 **Pay Button Size:** Switch button size between following options:   
 •	Small   
@@ -173,23 +173,23 @@ In **Apearance Settings** tag it is possible to customize the Amazon's component
 
 ## 5.7) Administration
 In **Administration** tag is shown an overview about Amazon Config update.   
-![10](https://github.com/FHConsultingBR/amazon/blob/master/img2/10.png)
+![10](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/10.png)
 
 # 6) Update Base Store
 
 1.	To update the Base Store open your Hybris Management Console (hMC) and find in left menu: Base Commerce ‣ Base Commerce   
-![11](https://github.com/FHConsultingBR/amazon/blob/master/img2/11.png) 
+![11](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/11.png) 
 
 2.	Choose the Bases Store that you want to install the **Amazon Payment** extension and then select **Administration** tab.
 
 3.	In **Unbound** session, find the **amazonConfig** property and click in the magnifying glass.   
-![12](https://github.com/FHConsultingBR/amazon/blob/master/img2/12.png)
+![12](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/12.png)
 
 4.	Click in **Search** button:   
-![13](https://github.com/FHConsultingBR/amazon/blob/master/img2/13.png)
+![13](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/13.png)
 
 5.	You can double click in first element result to select the **AmazonConfig**.   
-![14](https://github.com/FHConsultingBR/amazon/blob/master/img2/14.png)
+![14](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/14.png)
 
 6.	Please note, now the **amazonConfig** property have a new value. You must click in save icon to update your Base Store.
 
@@ -197,21 +197,21 @@ In **Administration** tag is shown an overview about Amazon Config update.
 
 The **AmazonPaymentInfo** is a feature that is able to handle the amazon order, you can access it.    
 In Hybris Management Console (hMC) ‣ Amazon Control Panel ‣ Amazon PaymentInfo   
-![15](https://github.com/FHConsultingBR/amazon/blob/master/img2/15.png)
+![15](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/15.png)
 
 You can looking for an amazon order, in **Search** page and double click on this order.    
 Click in **Amazon** tag.    
 You can check **Amazon** tag. Note that you have an overview information about the order selected and may improve some behavior in respective sections:
 
 ## In Order info section:   
-![16](https://github.com/FHConsultingBR/amazon/blob/master/img2/16.png)
+![16](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/16.png)
 
 **Close Button:** Order must have **Open** or **Suspended** status. You cannot request new authorizations when the order reference is in the **Closed** state. Captures on existing authorizations are still allowed. Refunds on captures are also still allowed.
 
 **Cancel Button:**  Capture does not need to have the **Pending**, **Completed** or **Closed** status, Order must have **Open** or **Suspended** status. You can cancel an order only if no money has been captured or charged on the order reference. Any pending authorization will be canceled and no new payment operations will be allowed in the future.
 
 ## In Authorization Info section:   
-![17](https://github.com/FHConsultingBR/amazon/blob/master/img2/17.png)
+![17](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/17.png)
 
 **Authorize Button:** Reserves a specified amount against the payment methods stored in the order reference.   
 
@@ -221,12 +221,12 @@ You cannot request captures against an authorization that is in the **Closed** s
 In the event of a partial capture, the remaining amount will be credited back to the order reference.
 
 ## In Capture Info section:   
-![18](https://github.com/FHConsultingBR/amazon/blob/master/img2/18.png)   
+![18](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/18.png)   
 
 **Capture Button:** Captures funds from an authorized payment instrument.
 
 ## In Refund Info section:   
-![19](https://github.com/FHConsultingBR/amazon/blob/master/img2/19.png)
+![19](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/19.png)
 
 **Refund button:** Refunds a previously captured amount.
 
@@ -235,37 +235,37 @@ In the event of a partial capture, the remaining amount will be credited back to
 ## 8.1) Adding the AmazonPaymentComponent and AmazonLoginAddonto in respective content slot via hMC
 
 1.	In Hybris Management Console (hMC) ‣ WCMS ‣ Pages   
-![20](https://github.com/FHConsultingBR/amazon/blob/master/img2/20.png) 
+![20](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/20.png) 
 
 2.	Search for and select the **cartPage**.   
-![21](https://github.com/FHConsultingBR/amazon/blob/master/img2/21.png) 
+![21](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/21.png) 
 
 3.	In **Property** tab, right click in **Page Template** property and click in **edit**.   
-![22](https://github.com/FHConsultingBR/amazon/blob/master/img2/22.png)
+![22](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/22.png)
 
 4.	Here, you can choose any available content slot, we advise Section 1 slot. Double click on selected slot.   
-![23](https://github.com/FHConsultingBR/amazon/blob/master/img2/23.png)
+![23](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/23.png)
 
 5.	In **Content Slot Name**, you must add the **Content Type**  into component Slot. Right click on **Valid component** type and  click on **“Add component Type”**.   
-![24](https://github.com/FHConsultingBR/amazon/blob/master/img2/24.png) 
+![24](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/24.png) 
 
 6.	Search by **“AmazonPaymentButtonComponent”** and double click in result to add the component in component slot, don't forget to click in save button to update.   
-![25](https://github.com/FHConsultingBR/amazon/blob/master/img2/25.png)
+![25](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/25.png)
 
 7.	After **Cart Page** updated, is necessary to add the **AmazonLoginComponent** into **Login page**, like the **Cart Page** is necessary find and update the **Login Page** as image below:   
-![26](https://github.com/FHConsultingBR/amazon/blob/master/img2/26.png)
+![26](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/26.png)
 
 8.	In **Property** tab, right click in value **Page Template** property and click in edit.   
-![27](https://github.com/FHConsultingBR/amazon/blob/master/img2/27.png)
+![27](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/27.png)
 
 9.	Here, you can choose any available content slot, we advise Section 1 slot. Double click on selected slot.   
-![28](https://github.com/FHConsultingBR/amazon/blob/master/img2/28.png)
+![28](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/28.png)
 
 10.	In **Content Slot Name**, you must add the **Content Type** into component Slot. Right click on **Valid component** type and  click on **“Add component Type”**.   
-![29](https://github.com/FHConsultingBR/amazon/blob/master/img2/29.png) 
+![29](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/29.png) 
 
 11.	Search by **AmazonLoginComponent** and double click in the result to add the component in component slot, don't forget to click **save** button to update.   
-![30](https://github.com/FHConsultingBR/amazon/blob/master/img2/30.png)
+![30](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/30.png)
 
 ## 8.2) Using Amazon components via cmscockpit
 
@@ -274,15 +274,15 @@ In the event of a partial capture, the remaining amount will be credited back to
 2.	In the left navigation menu, select hybris Site and hybris **Content Catalog / Staged**
 
 3.	First, find the **“cart Page”** and then in selected section click in “**+**” button, a window will open, select **AmazonPayButtonComponent**   
-![31](https://github.com/FHConsultingBR/amazon/blob/master/img2/31.png)
+![31](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/31.png)
 
 4.	Click on **Create a new Item**   
-![32](https://github.com/FHConsultingBR/amazon/blob/master/img2/32.png)
+![32](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/32.png)
 
 5.	Click on **done** button
 
 6.	The **AmazonPayButtonComponent** is already added into section, but unsynchronized, like image below   
-![33](https://github.com/FHConsultingBR/amazon/blob/master/img2/33.png)
+![33](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/33.png)
 
 7.	Click in the red cycle to synchronize the component with the Online version.
 
@@ -292,5 +292,4 @@ In the event of a partial capture, the remaining amount will be credited back to
 
 The **AmazonPaymentsAdvancedService.jar** (v 2013-01-01) delivered by Amazon uses the **gson-1.4 library**, which generates conflict with hybris' native version (**gson-2.2.4**).   
 To solve the conflicts between the versions, the Message class was deleted at **gson-1.4.jar** file and rewritten inside **amazonpayment** package.
-
 
