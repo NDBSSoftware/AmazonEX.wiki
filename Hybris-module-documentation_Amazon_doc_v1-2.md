@@ -46,7 +46,7 @@ like snippet code bellow:
 7.After built successful, start up your Hybris server and then update using **Hybris Administration Console**:
 
 1.	In update page, it is necessary to keep **Update running system** and **Clear the hMC configuration from the database** options as checked, like image:   
-![1](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/1.png   
+![1](https://github.com/FHBrasil/AmazonEX/blob/feature-amazonhybris5.5/img_HybrisModuleDocumentation/1.png)   
 
 2.	Scroll down the page and find and check the following applications:   
 ![2](https://github.com/FHConsultingBR/amazon/blob/master/img2/2.png)
@@ -292,6 +292,5 @@ In the event of a partial capture, the remaining amount will be credited back to
 
 The **AmazonPaymentsAdvancedService.jar** (v 2013-01-01) delivered by Amazon uses the **gson-1.4 library**, which generates conflict with hybris' native version (**gson-2.2.4**).   
 To solve the conflicts between the versions, the Message class was deleted at **gson-1.4.jar** file and rewritten inside **amazonpayment** package.
-
 
 
