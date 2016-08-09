@@ -4,5 +4,14 @@ The Amazon Payment Extension for SAP Hybris are available now for SAP Hybris ver
 
 There are 4 branchs in this repository. Each one for each SAP Hybris version.
 
+feature-amazonhybris5.0,
+
+feature-amazonhybris5.1,
+
+feature-amazonhybris5.5,
+
+feature-amazonhybris6.0
+
+
 You can find all source code, documentation and recipes installation scripts inside each branch.
  
